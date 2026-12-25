@@ -1,0 +1,1 @@
+n=30: 121 trees, 121 non-isomorphic, failures=0

@@ -1,0 +1,3 @@
+n=26: 2 trees, 2 non-isomorphic, failures=0
+n=28: 19 trees, 19 non-isomorphic, failures=0
+n=29: 7 trees, 7 non-isomorphic, failures=0
